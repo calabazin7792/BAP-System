@@ -208,7 +208,7 @@ module.exports = {
     return interaction.reply({
 
         content:
-            `✅ JoinCheck ${enabled ? "activado" : "desactivado"}.`,
+            `✅ JoinCheck ${enabled ? "enabled" : "disabled"}.`,
 
         ephemeral: true
 
