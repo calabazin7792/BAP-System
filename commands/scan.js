@@ -144,7 +144,7 @@ if (autoBan) {
     );
 
     console.log(
-        `👢 ${member.user.tag} expulsado automáticamente.`
+        `👢 ${member.user.tag} Kicked.`
     );
 
 }
@@ -194,7 +194,7 @@ if (autoBan) {
         if (!flagged.length) {
 
             resumen.addFields({
-                name: "✅ Resultado",
+                name: "✅ Result",
                 value: "Couldn't find any flagged member."
             });
 
