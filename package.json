@@ -1,0 +1,19 @@
+{
+  "name": "BAP-System",
+  "version": "1.3.0",
+  "description": "Bot para quitar gente no deseada de servidores de Discord",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "deploy": "node deploy-commands.js"
+  },
+  "author": "calabazin",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.11.0",
+    "discord.js": "^14.27.0",
+    "dotenv": "^17.2.1",
+    "node-cron": "^4.6.0",
+    "package.json": "^2.0.1"
+  }
+}
