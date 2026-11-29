@@ -130,7 +130,7 @@ module.exports = {
                 return interaction.reply({
 
                     content:
-                        "📄 La whitelist está vacía.",
+                        "📄 The whitelist is empty.",
 
                     ephemeral: true
 
