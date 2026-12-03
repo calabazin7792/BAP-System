@@ -41,4 +41,3 @@ A bot with many security features for Discord servers about Roblox.
 ##### If you’re the creator of RobloxWatcher and want to slit my throat, contact me on my Discord: calabazin7792
 ###### *This was vibecoded lol*
 ###### bad english cause its a dumb language
-###### bap system support server: discord.gg/metropolis (WARNING: foreign language)
