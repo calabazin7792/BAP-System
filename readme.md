@@ -39,5 +39,5 @@ A bot with many security features for Discord servers about Roblox.
 - Autoban and autokick are disabled by default
 ---
 ##### If you’re the creator of RobloxWatcher and want to slit my throat, contact me on my Discord: calabazin7792
-###### *This was vibecoded lol*
+###### *(most of) this was vibecoded lol*
 ###### bad english cause its a dumb language
